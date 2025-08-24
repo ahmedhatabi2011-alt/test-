@@ -1,0 +1,63 @@
+<!DOCTYPE html>mutter Ahmad
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Namensbegrüßung</title>
+</head>
+<body>
+    <h1>Willkommen test website!</h1>
+
+    <label for="name">Wie heißt du?</label>
+    <input type="text" id="name" placeholder="Dein Name">
+    <button onclick="begruesse()">Senden</button>
+
+    <p id="ausgabe"></p>
+
+    <script>
+        function begruesse() {
+            let name = document.getElementById("name").value;
+            document.getElementById("ausgabe").innerText =
+                "Hallo, " + name + "! Schön, dich zu sehen.";
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meine schöne Website</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #eef2f7;
+      color: #333;
+      margin: 20px auto;
+      max-width: 800px;
+      padding: 20px;
+    }
+    h1 {
+      color: #2c3e50;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    a {
+      color: #3498db;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Willkommen auf meiner Website!</h1>
+  <p>Hier zeige ich dir, wie du deine Seite mit einfachem CSS hübsch machen kannst.</p>
+  <p>Probier mal <a href="https://tailwindcss.com/">Tailwind CSS</a> oder <a href="https://getbootstrap.com/">Bootstrap</a> aus!</p>
+</body>
+</html>
